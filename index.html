@@ -146,7 +146,12 @@
                     </div>
                 </div>
                 <div class="contact-form">
-                    <form id="contactForm">
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Replace with your Access Key from https://web3forms.com -->
+                        <input type="hidden" name="access_key" value="682e75b8-52ed-403e-9024-d62c04149314">
+                        <!-- Send email to admin@stateeng.com -->
+                        <input type="hidden" name="redirect" value="false">
+                        
                         <div class="form-group">
                             <input type="text" id="name" name="name" placeholder="Your Name" required>
                         </div>
